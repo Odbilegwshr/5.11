@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <title>Untitled</title>
+</head>
+
+<body class="bg-gray-200">
+
+  <div class="grid gap-4 p-4 min-h-screen
+    grid-cols-1
+    md:grid-cols-2
+    md:grid-rows-[100px_1fr_1fr_100px]
+    lg:grid-cols-[20%_60%_20%]
+    lg:grid-rows-[100px_1fr_100px]">
+
+    <div class="bg-blue-300
+      order-1
+      md:col-span-2
+      lg:col-span-3">
+    </div>
+
+    <div class="bg-yellow-200
+      order-2
+      md:order-3
+      lg:order-4">
+    </div>
+
+    <div class="bg-pink-300
+      order-3
+      md:order-2
+      lg:order-2">
+    </div>
+
+    <div class="bg-blue-200
+      order-4
+      md:col-span-2
+      md:order-4
+      lg:col-span-1
+      lg:order-3">
+    </div>
+
+    <div class="bg-blue-400
+      order-5
+      md:col-span-2
+      lg:col-span-3">
+    </div>
+
+  </div>
+
+</body>
+</html>
